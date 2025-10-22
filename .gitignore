@@ -1,0 +1,40 @@
+# VS Code
+.vscode/
+.vscode-test/
+
+# System files
+AppData/
+*.log
+*.tmp
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# PHP
+*.swp
+*.swo
+*~
+
+# Database
+*.sqlite
+*.db
+
+# Cache
+cache/
+tmp/
+
+# Images (except project images)
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.tiff
+*.svg
+!старшинов.jpg
